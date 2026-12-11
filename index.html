@@ -1,231 +1,53 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark scroll-smooth">
   <head>
     <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hemant Patil | Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Hemant Milind Patil — Full Stack Developer | Java, Spring Boot, React</title>
+    <meta name="description" content="Portfolio of Hemant Milind Patil, Entry-level Full Stack Developer specializing in Java, Spring Boot, React.js, REST APIs, PostgreSQL, and AWS." />
+    
+    <!-- Open Graph / SEO -->
+    <meta property="og:title" content="Hemant Milind Patil — Full Stack Developer" />
+    <meta property="og:description" content="Entry-level Full Stack Developer who delivered a fintech Recurring Deposit system end to end with Java, Spring Boot, React.js and PostgreSQL." />
+    <meta property="og:type" content="website" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Structured Data Person Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Hemant Milind Patil",
+      "jobTitle": "Full Stack Developer",
+      "url": "https://github.com/hemant-7778",
+      "sameAs": [
+        "https://linkedin.com/in/hemantpatil7778",
+        "https://github.com/hemant-7778"
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Hummingbyte Technologies Pvt. Ltd."
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Adv. S. B. A. Baheti Arts and Commerce College, Jalgaon"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Pune",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "India"
+      }
+    }
+    </script>
   </head>
-  <body>
-    <header class="navbar">
-      <div class="logo">Hemant<span>Patil</span></div>
-      <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#achievements">Achievements</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <button id="theme-toggle">🌙</button>
-    </header>
-
-    <!-- HERO -->
-    <section id="home" class="hero">
-      <div class="hero-content">
-        <img src="./profile.jpg" alt="Hemant Patil" class="profile-img" />
-        <h1>Hi, I'm <span>Hemant Patil</span></h1>
-        <p class="hero-subtitle">Full Stack Developer • 1st Rank Holder</p>
-        <div class="hero-btns">
-          <a href="#projects" class="btn">View My Work</a>
-          <a href="#contact" class="btn outline">Get In Touch</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about" class="glass">
-      <h2>About Me</h2>
-      <div class="about-content">
-        <p>
-          I am a passionate <strong>Full Stack Developer</strong> and BCA
-          graduate with a <strong>1st Rank Holder</strong> distinction. I
-          specialize in building scalable, real-world web and mobile
-          applications with clean architecture and intuitive user interfaces.
-        </p>
-        <p>
-          With expertise in both frontend and backend technologies, I'm driven
-          by continuous learning and delivering high-quality solutions that
-          solve real problems. I'm particularly interested in creating seamless
-          user experiences and robust backend systems.
-        </p>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills">
-      <h2>Skills & Expertise</h2>
-      <div class="skills-container">
-        <div class="skill-category">
-          <h3>🔤 Languages</h3>
-          <div class="skills-grid">
-            <div class="skill-tag">HTML</div>
-            <div class="skill-tag">CSS</div>
-            <div class="skill-tag">JavaScript</div>
-            <div class="skill-tag">Java</div>
-            <div class="skill-tag">Python</div>
-            <div class="skill-tag">PHP</div>
-            <div class="skill-tag">React</div>
-            <div class="skill-tag">Node.js</div>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3>🏗️ Frameworks & Tools</h3>
-          <div class="skills-grid">
-            <div class="skill-tag">Spring Boot</div>
-            <div class="skill-tag">JDBC</div>
-            <div class="skill-tag">Servlet</div>
-            <div class="skill-tag">Django</div>
-            <div class="skill-tag">Git & GitHub</div>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3>🗄️ Databases</h3>
-          <div class="skills-grid">
-            <div class="skill-tag">MySQL</div>
-            <div class="skill-tag">PostgreSQL</div>
-            <div class="skill-tag">MongoDB</div>
-            <div class="skill-tag">SQLite</div>
-          </div>
-        </div>
-        <div class="skill-category">
-          <h3>💼 Soft Skills</h3>
-          <div class="skills-grid">
-            <div class="skill-tag">Communication</div>
-            <div class="skill-tag">Project Management</div>
-            <div class="skill-tag">Problem Solving</div>
-            <div class="skill-tag">Team Collaboration</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects">
-      <h2>Projects</h2>
-
-      <div class="projects-grid">
-        <div class="project-card">
-          <div class="project-header">🏠</div>
-          <h3>RoomMatch</h3>
-          <p>
-            A full-stack matchmaking web application connecting users with compatible roommates based on lifestyle preferences. Features real-time chat, room routing, and admin moderation.
-          </p>
-          <div class="tech-stack">
-            <span class="tech">Java</span>
-            <span class="tech">Spring Boot</span>
-            <span class="tech">PostgreSQL</span>
-            <span class="tech">Vanilla JS</span>
-          </div>
-          <div class="card-btns">
-            <a
-              href="https://github.com/hemant-7778/roommatch"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn small"
-              >View Code →</a
-            >
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-header">📱</div>
-          <h3>Clinic Management System</h3>
-          <p>
-            An Android application that manages patient registration,
-            appointment scheduling, and doctor availability with comprehensive
-            validation and user-friendly interface.
-          </p>
-          <div class="tech-stack">
-            <span class="tech">Java</span>
-            <span class="tech">XML</span>
-            <span class="tech">SQLite</span>
-          </div>
-          <div class="card-btns">
-            <a
-              href="https://github.com/hemant-7778/Clinic_Manager"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn small"
-              >View Code →</a
-            >
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-header">🛡️</div>
-          <h3>Safe Zone Sanitization</h3>
-          <p>
-            A digital monitoring system designed to track and manage sanitized
-            zones for enhanced public safety and hygiene maintenance.
-          </p>
-          <div class="tech-stack">
-            <span class="tech">PHP</span>
-            <span class="tech">HTML</span>
-            <span class="tech">CSS</span>
-            <span class="tech">JavaScript</span>
-            <span class="tech">MySQL</span>
-          </div>
-          <div class="card-btns">
-            <a
-              href="https://github.com/hemant-7778/php-sms"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn small"
-              >View Code →</a
-            >
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ACHIEVEMENTS -->
-    <section id="achievements" class="glass highlight">
-      <h2>Achievements</h2>
-      <p class="rank">🥇 1st Rank Holder in Graduation</p>
-      <p>
-        Awarded for outstanding academic excellence and consistent performance
-        in BCA.
-      </p>
-      <a class="btn">Download Resume</a>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="contact-section">
-      <h2>Get In Touch</h2>
-      <p class="contact-text">Let's build something amazing together 🚀</p>
-      <div class="contact-info">
-        <div class="contact-item">
-          <span class="icon">📧</span>
-          <a href="mailto:hmpatil7778@gmail.com">hmpatil7778@gmail.com</a>
-        </div>
-        <div class="contact-item">
-          <span class="icon">📱</span>
-          <a href="tel:+919119565615">+91 9119565615</a>
-        </div>
-      </div>
-      <div class="contact-links">
-        <a
-          href="https://www.linkedin.com/in/hemant-patil-14ba25295"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="social-btn"
-          >💼 LinkedIn</a
-        >
-        <a
-          href="https://github.com/hemant-7778"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="social-btn"
-          >🐙 GitHub</a
-        >
-      </div>
-    </section>
-
-    <footer>
-      <p>© 2026 Hemant Patil</p>
-    </footer>
-
-    <script src="script.js"></script>
+  <body class="bg-dark-bg text-slate-100 font-sans antialiased selection:bg-blue-500 selection:text-white overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
